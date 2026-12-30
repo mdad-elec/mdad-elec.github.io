@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mohamed Ahmed Elbereir — Systems &amp; Forward Deployed AI Engineering</title>
-  <meta name="description" content="Technical case studies by Mohamed Ahmed Elbereir: governed Rust multi-agent runtimes, on-prem GPU clusters (DGX Spark, Jetson Thor, RTX, FEVM), upstream CUDA kernels, ERPNext MCP boundaries, and CPU-only WebRTC voice loops.">
+  <title>Mohamed Ahmed Elbereir — AI Systems Architecture &amp; Infrastructure</title>
+  <meta name="description" content="Mohamed Ahmed Elbereir builds autonomous multi-agent platforms, on-prem AI compute infrastructure, real-time voice systems, and large-scale enterprise and humanitarian technology.">
   <link rel="canonical" href="https://mdad-elec.github.io/">
-  <meta property="og:title" content="Mohamed Ahmed Elbereir — Forward Deployed AI &amp; Systems Architecture">
-  <meta property="og:description" content="Selected architectural case studies: 40+ crate Rust agent OS, heterogeneous on-prem AI cluster + merged RTX 3090 CUDA PRs, -72% ERP support copilot, and 0/10 echo voice control.">
+  <meta property="og:title" content="Mohamed Ahmed Elbereir — AI Systems Architecture &amp; Infrastructure">
+  <meta property="og:description" content="Autonomous multi-agent runtimes, on-prem AI compute clusters, real-time voice interfaces, enterprise AI platforms, and national-scale humanitarian tech.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mdad-elec.github.io/">
   <meta name="twitter:card" content="summary">
@@ -55,7 +55,7 @@
       color: var(--ink);
       font-family: var(--sans);
       font-size: 15.5px;
-      line-height: 1.64;
+      line-height: 1.66;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -146,7 +146,7 @@
     .lead {
       font-size: 16.5px;
       color: #d3d8e0;
-      max-width: 58ch;
+      max-width: 56ch;
       margin: 0 0 26px;
     }
     .cta-row {
@@ -209,7 +209,7 @@
     .dossier dt { color: var(--obsidian-muted); }
     .dossier dd { margin: 0; text-align: right; color: var(--obsidian-ink); font-weight: 500; }
 
-    /* Proof Strip inside dark band */
+    /* Pillar Strip inside dark band */
     .proof-strip {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -224,18 +224,18 @@
     .proof-num {
       display: block;
       font-family: var(--serif);
-      font-size: 1.8rem;
+      font-size: 1.55rem;
       font-weight: 600;
-      line-height: 1.1;
+      line-height: 1.15;
       color: #fff;
-      margin-bottom: 4px;
+      margin-bottom: 5px;
     }
     .proof-label {
       display: block;
       font-family: var(--mono);
       font-size: 11.2px;
       color: var(--obsidian-muted);
-      line-height: 1.42;
+      line-height: 1.45;
     }
 
     /* Main light architectural plate section */
@@ -296,7 +296,7 @@
       color: var(--surface);
     }
 
-    /* Technical case studies */
+    /* System plates */
     .studies { display: flex; flex-direction: column; gap: 28px; }
     .study {
       background: var(--surface);
@@ -357,52 +357,13 @@
     .spec-grid {
       display: flex;
       flex-direction: column;
-      gap: 10px;
-      margin-bottom: 16px;
+      gap: 12px;
+      margin-bottom: 20px;
     }
     .spec-block {
-      font-size: 14.4px;
+      font-size: 14.6px;
       color: #272c35;
       margin: 0;
-    }
-    .spec-tag {
-      display: inline-block;
-      font-family: var(--mono);
-      font-size: 10.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.07em;
-      color: var(--accent);
-      font-weight: 600;
-      margin-right: 6px;
-    }
-    .tradeoff-box {
-      padding: 11px 13px;
-      background: var(--surface-tint);
-      border-left: 2.5px solid var(--ink);
-      font-size: 13.6px;
-      color: #262c35;
-      margin-bottom: 16px;
-    }
-    .tradeoff-box b { color: var(--ink); }
-
-    .metrics {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px 24px;
-      padding: 14px 0;
-      border-top: 1px solid var(--rule);
-      border-bottom: 1px solid var(--rule);
-      margin-bottom: 14px;
-      font-family: var(--mono);
-      font-size: 11.2px;
-      color: var(--muted);
-    }
-    .metrics b {
-      display: block;
-      font-size: 15px;
-      color: var(--ink);
-      font-weight: 600;
-      margin-bottom: 2px;
     }
     .links {
       display: flex;
@@ -410,6 +371,8 @@
       gap: 10px 18px;
       font-family: var(--mono);
       font-size: 12.2px;
+      padding-top: 14px;
+      border-top: 1px solid var(--rule);
     }
     .links a {
       color: var(--accent);
@@ -433,7 +396,7 @@
       line-height: 1.45;
     }
 
-    /* Two-column Leadership & Stack */
+    /* Two-column Leadership & Domains */
     .two-col {
       display: grid;
       grid-template-columns: 1.35fr 1fr;
@@ -555,9 +518,7 @@
         gap: 10px;
         padding: 16px 0 14px;
       }
-      .brand {
-        font-size: 13px;
-      }
+      .brand { font-size: 13px; }
       .nav-links {
         width: 100%;
         justify-content: flex-start;
@@ -566,9 +527,7 @@
         border-top: 1px solid rgba(40, 48, 59, 0.7);
         font-size: 12px;
       }
-      .nav-links a {
-        padding: 2px 0;
-      }
+      .nav-links a { padding: 2px 0; }
     }
     @media (max-width: 520px) {
       .wrap { padding: 0 20px; }
@@ -583,65 +542,67 @@
     <nav>
       <a class="brand" href="#top">mohamed<span>.</span>elbereir</a>
       <div class="nav-links">
-        <a href="#systems">Case Studies</a>
+        <a href="#systems">Systems</a>
         <a href="#writing">Writing</a>
-        <a href="#leadership">Delivery &amp; Stack</a>
+        <a href="#leadership">Track Record</a>
         <a href="https://github.com/mdad-elec" target="_blank" rel="noopener">GitHub</a>
         <a href="https://linkedin.com/in/mohamedahmed-elbereir" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://dev.to/mohamedahmed_elbereir" target="_blank" rel="noopener">DEV.to</a>
       </div>
     </nav>
 
     <header class="hero anim-1" id="top">
       <div>
-        <p class="eyebrow">Forward Deployed AI Engineer &middot; Systems &amp; Compute Architecture</p>
+        <p class="eyebrow">AI Systems Architect &middot; Autonomous Agents &amp; Compute</p>
         <h1>Mohamed Ahmed Elbereir</h1>
         <p class="lead">
-          I architect governed multi-agent runtimes, operate heterogeneous on-prem GPU clusters, optimize CUDA inference kernels, and coach cross-functional enterprise teams to run AI in production without external consultants.
+          I build autonomous multi-agent platforms, on-prem AI compute infrastructure, and real-time voice interfaces, taking complex AI systems from the GPU and runtime layer all the way into live enterprise and public-interest operations.
         </p>
         <div class="cta-row">
-          <a class="btn primary" href="#systems">Read Case Studies</a>
-          <a class="btn" href="https://github.com/mdad-elec" target="_blank" rel="noopener">GitHub Profile</a>
+          <a class="btn primary" href="#systems">Explore Systems</a>
+          <a class="btn" href="https://github.com/mdad-elec" target="_blank" rel="noopener">GitHub</a>
           <a class="btn" href="https://linkedin.com/in/mohamedahmed-elbereir" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn" href="mailto:mdad.alwathig@gmail.com">mdad.alwathig@gmail.com</a>
+          <a class="btn" href="https://x.com/babymdad" target="_blank" rel="noopener">X (@babymdad)</a>
+          <a class="btn" href="mailto:mdad.alwathig@gmail.com">Email</a>
         </div>
       </div>
 
-      <aside class="dossier" aria-label="Technical dossier">
+      <aside class="dossier" aria-label="Overview">
         <div class="dossier-head">
-          <span><span class="dot"></span>GCC &amp; Remote</span>
-          <span>5+ yrs production</span>
+          <span><span class="dot"></span>Manama, Bahrain</span>
+          <span>GCC &amp; Global</span>
         </div>
         <dl>
-          <dt>Track</dt>
-          <dd>Forward Deployed AI &middot; Technical Lead</dd>
-          <dt>Runtime</dt>
-          <dd>Rust &middot; Python &middot; TS &middot; CUDA/C++</dd>
-          <dt>Hardware</dt>
-          <dd>DGX Spark &middot; Thor &middot; RTX &middot; FEVM</dd>
-          <dt>Protocols</dt>
-          <dd>MCP &middot; ACP v1 &middot; AG-UI &middot; WebRTC</dd>
+          <dt>Focus</dt>
+          <dd>Autonomous Agents &middot; AI Infra</dd>
+          <dt>Core Stack</dt>
+          <dd>Rust &middot; Python &middot; TypeScript &middot; CUDA</dd>
+          <dt>Compute</dt>
+          <dd>DGX Spark &middot; Jetson Thor &middot; RTX</dd>
+          <dt>Interfaces</dt>
+          <dd>MCP &middot; ACP &middot; WebRTC &middot; OpenUSD</dd>
           <dt>Languages</dt>
-          <dd>Arabic (native) &middot; English</dd>
+          <dd>Arabic &middot; English</dd>
         </dl>
       </aside>
     </header>
 
-    <div class="proof-strip anim-2" aria-label="Measured outcomes">
+    <div class="proof-strip anim-2" aria-label="Focus pillars">
       <div class="proof-item">
-        <span class="proof-num">40+ crates</span>
-        <span class="proof-label">Governed Rust agent OS (~4,600+ tests) powering a broad enterprise agent fleet</span>
+        <span class="proof-num">Agent OS</span>
+        <span class="proof-label">Governed Rust multi-agent runtime and sandboxed execution powering enterprise agent fleets</span>
       </div>
       <div class="proof-item">
-        <span class="proof-num">+5.8%</span>
-        <span class="proof-label">Bit-exact RTX 3090 speedup across 3 merged upstream DeepSeek V4.1 CUDA PRs</span>
+        <span class="proof-num">On-Prem AI</span>
+        <span class="proof-label">Heterogeneous local GPU clusters and upstream contributions to inference and agent stacks</span>
       </div>
       <div class="proof-item">
-        <span class="proof-num">-72%</span>
-        <span class="proof-label">ERP support tickets after in-Desk copilot, OAuth 2.0 MCP &amp; in-house transformation</span>
+        <span class="proof-num">Voice &amp; Control</span>
+        <span class="proof-label">Local-first WebRTC voice systems built to direct autonomous coding workflows hands-free</span>
       </div>
       <div class="proof-item">
-        <span class="proof-num">8.1M+</span>
-        <span class="proof-label">Students reached leading a 6-person UNICEF Sudan rollout with Microsoft</span>
+        <span class="proof-num">8M+ Students</span>
+        <span class="proof-label">National offline-first learning platform delivered across Sudan with UNICEF and Microsoft</span>
       </div>
     </div>
   </div>
@@ -651,129 +612,119 @@
 
   <section id="systems">
     <div class="sec-head">
-      <h2>Selected Architectural Case Studies</h2>
-      <span class="sec-num">01 / ENGINEERING DEEP DIVES</span>
+      <h2>Selected Systems</h2>
+      <span class="sec-num">01 / ARCHITECTURE &amp; PUBLIC WORK</span>
     </div>
     <p class="sec-intro">
-      Five representative architectures drawn from a wider production fleet and private infrastructure estate. Each plate documents the constraint that broke off-the-shelf tooling, the system design that resolved it, and verified numbers.
+      High-level overview across private production infrastructure, open-source tooling, and public platforms.
     </p>
 
-    <div class="filter-bar" role="tablist" aria-label="Filter case studies by domain">
+    <div class="filter-bar" role="tablist" aria-label="Filter systems by domain">
       <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Systems (5)</button>
-      <button class="filter-btn" type="button" data-filter="agents" aria-pressed="false">Agent Runtimes &amp; MCP</button>
-      <button class="filter-btn" type="button" data-filter="compute" aria-pressed="false">Cluster &amp; CUDA Inference</button>
-      <button class="filter-btn" type="button" data-filter="realtime" aria-pressed="false">Voice &amp; Verification</button>
+      <button class="filter-btn" type="button" data-filter="agents" aria-pressed="false">Agents &amp; Enterprise</button>
+      <button class="filter-btn" type="button" data-filter="compute" aria-pressed="false">Compute &amp; Upstream</button>
+      <button class="filter-btn" type="button" data-filter="realtime" aria-pressed="false">Voice &amp; Platforms</button>
     </div>
 
     <div class="studies">
 
-      <!-- CASE 1: On-Prem AI Compute Cluster & Upstream CUDA Kernels -->
+      <!-- PLATE 1: On-Prem AI Compute Infrastructure & Upstream Open Source -->
       <article class="study" id="case-compute-cluster" data-domain="compute">
         <div>
           <div class="study-meta">
-            <span>On-Prem Cluster &middot; Upstream CUDA / C++</span>
-            <span class="pill upstream">3 Merged Upstream PRs</span>
+            <span>On-Prem Compute &middot; Upstream Open Source</span>
+            <span class="pill upstream">Private Cluster &amp; Upstream</span>
           </div>
-          <h3>Heterogeneous On-Prem AI Compute Cluster &amp; DeepSeek V4.1 CUDA Kernels</h3>
+          <h3>Heterogeneous On-Prem AI Infrastructure &amp; Upstream Inference</h3>
           <div class="spec-grid">
-            <p class="spec-block"><span class="spec-tag">Constraint</span>Enterprise workloads with proprietary ERP, 3D/USD product data, and long multi-turn context cannot live purely on public cloud APIs, while consumer/edge GPUs stall under naive MoE memory streaming and repeated prompt re-prefill.</p>
-            <p class="spec-block"><span class="spec-tag">Architecture</span>Stood up and operated a mixed hardware estate spanning NVIDIA DGX Spark, Jetson Thor (bilingual Arabic/English TTS), RTX 5070 Ti / 3090, and FEVM nodes serving 131K-context Qwen4-35B-A3B alongside NVIDIA NIM, OpenUSD/Omniverse 3D pipelines, and internal MCP gateways. Upstream in <b>zephel01/Abyss</b>, fused DeepSeek V4.1 verify-window mHC column reads into a single CUDA kernel launch, built multi-turn KV-cache conversation slots, and repaired truncated DSML tool-call recovery.</p>
-          </div>
-          <div class="tradeoff-box">
-            <b>Why bit-exact matters:</b> Quantization shortcuts can silently corrupt structured tool calls. Fusing the mHC memory reads kept outputs bit-for-bit identical while delivering a +5.8% wall-clock gain on RTX 3090.
-          </div>
-          <div class="metrics">
-            <span><b>+5.8%</b>bit-exact RTX 3090</span>
-            <span><b>131K ctx</b>local Qwen4-35B-A3B</span>
-            <span><b>4 tiers</b>Spark &middot; Thor &middot; RTX &middot; FEVM</span>
-            <span><b>3 PRs</b>merged in zephel01/Abyss</span>
+            <p class="spec-block">
+              Operating a mixed on-prem GPU estate across NVIDIA DGX Spark, Jetson Thor, and RTX workstations to run long-context open-weight models, 3D/OpenUSD pipelines, and local speech and inference gateways independently of public cloud APIs.
+            </p>
+            <p class="spec-block">
+              Beyond internal infrastructure, I contribute upstream to open-source AI and inference projects, including GPU kernel and multi-turn KV work in <b>zephel01/Abyss</b> and security hardening accepted into NVIDIA's computer-use agent stack (<b>NVIDIA/NOCA</b>).
+            </p>
           </div>
           <div class="links">
-            <a href="https://github.com/zephel01/Abyss/pull/84" target="_blank" rel="noopener">PR #84 (CUDA mHC kernel) &rarr;</a>
-            <a href="https://github.com/zephel01/Abyss/pull/86" target="_blank" rel="noopener">PR #86 (KV conversation slots) &rarr;</a>
-            <a href="https://github.com/zephel01/Abyss/pull/87" target="_blank" rel="noopener">PR #87 (DSML recovery) &rarr;</a>
+            <a href="https://github.com/zephel01/Abyss/pulls?q=is%3Apr+author%3Amdad-elec" target="_blank" rel="noopener">Abyss Upstream PRs &rarr;</a>
+            <a href="https://github.com/NVIDIA/NOCA/issues/100" target="_blank" rel="noopener">NVIDIA/NOCA Contribution &rarr;</a>
+            <a href="https://dev.to/mohamedahmed_elbereir/getting-a-loopback-binding-fix-into-nvidias-computer-use-agent-even-when-outside-prs-are-closed-4j2f" target="_blank" rel="noopener">DEV.to Write-up &rarr;</a>
           </div>
         </div>
         <div class="diagram">
-          <svg viewBox="0 0 420 225" role="img" aria-label="Heterogeneous on-prem AI compute cluster and Abyss CUDA tiering">
+          <svg viewBox="0 0 420 220" role="img" aria-label="Heterogeneous on-prem AI compute cluster architecture">
             <rect x="12" y="14" width="120" height="48" rx="2" fill="#181d24" stroke="#111418" stroke-width="1.2"/>
-            <text x="72" y="34" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#f3efe6">DGX Spark &amp; FEVM</text>
-            <text x="72" y="49" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#d49b4b">131K Qwen4 / NIM</text>
+            <text x="72" y="34" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#f3efe6">DGX Spark</text>
+            <text x="72" y="49" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#d49b4b">Open Models / NIM</text>
 
             <rect x="150" y="14" width="120" height="48" rx="2" fill="#e6eff6" stroke="#134a74" stroke-width="1.3"/>
-            <text x="210" y="34" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#134a74">RTX 5070Ti / 3090</text>
-            <text x="210" y="49" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#134a74">Abyss + OpenUSD</text>
+            <text x="210" y="34" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#134a74">RTX Nodes</text>
+            <text x="210" y="49" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#134a74">MoE &amp; OpenUSD</text>
 
             <rect x="288" y="14" width="120" height="48" rx="2" fill="#e4f2eb" stroke="#176643" stroke-width="1.3"/>
             <text x="348" y="34" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#176643">Jetson Thor</text>
-            <text x="348" y="49" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#176643">AR/EN TTS edge</text>
+            <text x="348" y="49" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#176643">Edge &amp; Speech</text>
 
-            <rect x="12" y="92" width="396" height="42" rx="2" fill="#fcfaf5" stroke="#14171c" stroke-width="1.2"/>
-            <text x="210" y="110" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#14171c">Upstream CUDA Path: Fused mHC Read (1 launch, +5.8%) + KV Slots</text>
-            <text x="210" y="124" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#505865">Zero turn re-prefill &middot; clean truncated DSML tool-call recovery</text>
+            <rect x="12" y="90" width="396" height="42" rx="2" fill="#fcfaf5" stroke="#14171c" stroke-width="1.2"/>
+            <text x="210" y="108" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#14171c">Local Inference, CUDA Path &amp; Internal MCP Gateways</text>
+            <text x="210" y="122" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#505865">Long-context open models &middot; tiered MoE serving &middot; private data boundary</text>
 
-            <rect x="12" y="160" width="122" height="46" rx="2" fill="#f8ece4" stroke="#8c3f14" stroke-width="1.1"/>
-            <text x="73" y="180" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#8c3f14">GPU VRAM</text>
-            <text x="73" y="194" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#8c3f14">hot experts + KV</text>
+            <rect x="12" y="158" width="122" height="46" rx="2" fill="#f8ece4" stroke="#8c3f14" stroke-width="1.1"/>
+            <text x="73" y="178" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#8c3f14">GPU VRAM</text>
+            <text x="73" y="192" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#8c3f14">Active Experts &amp; KV</text>
 
-            <rect x="149" y="160" width="122" height="46" rx="2" fill="#fcfaf5" stroke="#14171c" stroke-width="1.1"/>
-            <text x="210" y="180" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#14171c">Host RAM</text>
-            <text x="210" y="194" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#505865">warm MoE weights</text>
+            <rect x="149" y="158" width="122" height="46" rx="2" fill="#fcfaf5" stroke="#14171c" stroke-width="1.1"/>
+            <text x="210" y="178" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#14171c">Host Memory</text>
+            <text x="210" y="192" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#505865">Warm Model Weights</text>
 
-            <rect x="286" y="160" width="122" height="46" rx="2" fill="#f1ece1" stroke="#9d9382" stroke-width="1.1"/>
-            <text x="347" y="180" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#3a352c">NVMe &amp; QNAP</text>
-            <text x="347" y="194" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#505865">280 GB cold + USD</text>
+            <rect x="286" y="158" width="122" height="46" rx="2" fill="#f1ece1" stroke="#9d9382" stroke-width="1.1"/>
+            <text x="347" y="178" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#3a352c">Cluster Storage</text>
+            <text x="347" y="192" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#505865">Model &amp; 3D Assets</text>
 
-            <path d="M72 62 L72 92 M210 62 L210 92 M348 62 L348 92" stroke="#505865" stroke-width="1.1"/>
-            <path d="M210 134 L210 160 M210 147 L73 147 L73 160 M210 147 L347 147 L347 160" stroke="#8c3f14" stroke-width="1.1" fill="none"/>
+            <path d="M72 62 L72 90 M210 62 L210 90 M348 62 L348 90" stroke="#505865" stroke-width="1.1"/>
+            <path d="M210 132 L210 158 M210 145 L73 145 L73 158 M210 145 L347 145 L347 158" stroke="#8c3f14" stroke-width="1.1" fill="none"/>
           </svg>
-          <p class="diagram-cap">Fig 1. Heterogeneous cluster tiers paired with single-launch mHC CUDA reads and slot-retained KV prefixes.</p>
+          <p class="diagram-cap">Fig 1. On-prem heterogeneous GPU topology built for private enterprise AI workloads.</p>
         </div>
       </article>
 
-      <!-- CASE 2: Governed Multi-Agent Fleet & Sandboxed Runtime (Rust) -->
+      <!-- PLATE 2: Governed Multi-Agent Operating System -->
       <article class="study" id="case-agent-runtime" data-domain="agents">
         <div>
           <div class="study-meta">
-            <span>Production Runtime &middot; Rust (40+ Crates)</span>
-            <span class="pill private">Sanitized Architecture</span>
+            <span>Autonomous Runtime &middot; Rust</span>
+            <span class="pill private">Private Production Platform</span>
           </div>
-          <h3>Governed Multi-Agent Operating System &amp; Production Agent Fleet</h3>
+          <h3>Governed Multi-Agent Operating System</h3>
           <div class="spec-grid">
-            <p class="spec-block"><span class="spec-tag">Constraint</span>Most agent frameworks let reasoning loops call write APIs directly, leaving no durable fence against stale retries, silent ledger edits, or runaway spend when multiple operators and agents share live ERP and financial rails.</p>
-            <p class="spec-block"><span class="spec-tag">Architecture</span>Built a durable Rust orchestration kernel (40+ crates, 5,000+ commits, ~4,600+ tests) powering a broad fleet of internal agents across ERP, finance, e-commerce, and R&amp;D 3D/media workflows. Every consequential step runs inside a versioned graph with fenced Postgres activity leases, canonical-JSON hashed execution profiles, pre-flight integer-&mu;USD cost admission, Firecracker microVM sandboxes over <code>vsock</code>, ACP v1 / AG-UI streams, fail-closed Allow cards, and an append-only event ledger.</p>
-          </div>
-          <div class="tradeoff-box">
-            <b>Organizational multiplier:</b> Pairing governed agents with custom ETL pipelines let internal teams replace external ERP consultants completely (5,169 invoices audited at 98.2% item accuracy; 1,000+ POs at 99% success / 0% collisions) while coaching IT, Design, and R&amp;D staff to run custom agents daily.
-          </div>
-          <div class="metrics">
-            <span><b>~4,600+</b>automated tests</span>
-            <span><b>~5x faster</b>finance &amp; logistics</span>
-            <span><b>98.2%</b>5,169-invoice audit</span>
-            <span><b>0 external</b>ERP consultants</span>
+            <p class="spec-block">
+              Architected a durable multi-agent runtime in Rust designed to run autonomous agent fleets against real enterprise infrastructure without handing unconstrained write access to model loops.
+            </p>
+            <p class="spec-block">
+              Combines versioned execution graphs, isolated Firecracker microVM sandboxes, strict policy and budget gates, human approval flows, and an append-only event ledger. Powering daily workflows across operations, finance, e-commerce, and R&amp;D enabled the company to bring core enterprise systems fully in-house.
+            </p>
           </div>
           <div class="links">
-            <a href="#case-erp-mcp">Inspect public MCP/Copilot counterparts &darr;</a>
-            <a href="#contact">Request sanitized walkthrough &rarr;</a>
+            <a href="#case-erp-mcp">Public ERP &amp; MCP Counterparts &darr;</a>
+            <a href="#contact">Get in Touch &rarr;</a>
           </div>
         </div>
         <div class="diagram">
           <svg viewBox="0 0 420 220" role="img" aria-label="Governed Rust multi-agent operating system architecture">
             <rect x="12" y="14" width="116" height="46" rx="2" fill="#fcfaf5" stroke="#14171c" stroke-width="1.2"/>
-            <text x="70" y="34" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#14171c">ACP v1 / AG-UI</text>
-            <text x="70" y="48" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#505865">multi-user fleet</text>
+            <text x="70" y="34" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#14171c">Agent Fleet</text>
+            <text x="70" y="48" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#505865">ACP / AG-UI</text>
 
             <rect x="152" y="14" width="116" height="46" rx="2" fill="#e6eff6" stroke="#134a74" stroke-width="1.3"/>
-            <text x="210" y="34" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#134a74">Policy &amp; Budget</text>
-            <text x="210" y="48" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#134a74">Allow card + &mu;USD</text>
+            <text x="210" y="34" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#134a74">Policy &amp; Approval</text>
+            <text x="210" y="48" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#134a74">Fail-Closed Gates</text>
 
             <rect x="292" y="14" width="116" height="46" rx="2" fill="#e4f2eb" stroke="#176643" stroke-width="1.3"/>
-            <text x="350" y="34" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#176643">Fenced Leases</text>
-            <text x="350" y="48" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#176643">Firecracker vsock</text>
+            <text x="350" y="34" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#176643">Sandboxed Exec</text>
+            <text x="350" y="48" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#176643">Firecracker MicroVM</text>
 
             <rect x="12" y="96" width="396" height="40" rx="2" fill="#181d24" stroke="#111418" stroke-width="1.2"/>
-            <text x="210" y="114" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#f3efe6">Append-Only PostgreSQL Event Ledger + Durable Outbox</text>
-            <text x="210" y="128" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#d49b4b">canonical-JSON profile hash &middot; proposer &ne; approver &ne; executor</text>
+            <text x="210" y="114" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#f3efe6">Append-Only Event Ledger &amp; Durable Execution State</text>
+            <text x="210" y="128" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.2" fill="#d49b4b">Separation of reasoning, approval, and execution</text>
 
             <rect x="12" y="164" width="122" height="36" rx="2" fill="#f1ece1" stroke="#9d9382" stroke-width="1"/>
             <text x="73" y="186" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.2" fill="#3a352c">Sandbox Tier</text>
@@ -786,29 +737,25 @@
             <path d="M210 60 L210 96 M350 60 L350 96" stroke="#134a74" stroke-width="1.1" stroke-dasharray="3,3"/>
             <path d="M73 136 L73 164 M210 136 L210 164 M347 136 L347 164" stroke="#505865" stroke-width="1"/>
           </svg>
-          <p class="diagram-cap">Fig 2. Single governed execution path separating agent reasoning from fenced sandbox and ERP writes.</p>
+          <p class="diagram-cap">Fig 2. Governed execution runtime separating autonomous reasoning from live operational writes.</p>
         </div>
       </article>
 
-      <!-- CASE 3: deskpilot + erpnext-mcp-native -->
+      <!-- PLATE 3: deskpilot + erpnext-mcp-native -->
       <article class="study" id="case-erp-mcp" data-domain="agents">
         <div>
           <div class="study-meta">
-            <span>Open Source &middot; MIT &middot; Enterprise MCP</span>
+            <span>Open Source &middot; Enterprise MCP</span>
             <span class="pill">Live Repositories</span>
           </div>
-          <h3>deskpilot &amp; erpnext-mcp-native — Permission-Enforced ERP Copilot &amp; MCP Server</h3>
+          <h3>Native Enterprise ERP Copilot &amp; Permission-Enforced MCP Layer</h3>
           <div class="spec-grid">
-            <p class="spec-block"><span class="spec-tag">Constraint</span>External RAG wrappers around ERP databases fabricate screen navigation steps and bypass document-level role permissions, exposing financial counts to unauthorized operators.</p>
-            <p class="spec-block"><span class="spec-tag">Architecture</span>Embedded the copilot directly inside ERPNext Desk to drive contextual on-screen walkthroughs grounded in SOPs and live records, backed by an in-process Frappe v16 MCP server exposing 16 read-only tools over OAuth 2.0 and API-key auth. Every query executes through native Frappe ORM permission checks with structured usage telemetry.</p>
-          </div>
-          <div class="tradeoff-box">
-            <b>Why in-process read-only first:</b> Keeping the initial MCP surface strictly read-only inside Frappe's own permission boundary earned immediate finance-team sign-off and removed 72% of routine ERP support tickets before any write tools were added.
-          </div>
-          <div class="metrics">
-            <span><b>-72%</b>ERP support issues</span>
-            <span><b>16 tools</b>in-process MCP</span>
-            <span><b>OAuth 2.0</b>ORM role-scoped</span>
+            <p class="spec-block">
+              Enterprise AI breaks down when bolted on as an external wrapper disconnected from real UI state and role permissions.
+            </p>
+            <p class="spec-block">
+              <b>deskpilot</b> embeds a guided copilot directly inside ERPNext Desk grounded in live records and internal SOPs. <b>erpnext-mcp-native</b> runs an in-process MCP server over OAuth 2.0 so external agents inherit native Frappe ORM permissions and audit boundaries automatically.
+            </p>
           </div>
           <div class="links">
             <a href="https://github.com/mdad-elec/deskpilot" target="_blank" rel="noopener">github.com/mdad-elec/deskpilot &rarr;</a>
@@ -818,77 +765,73 @@
         <div class="diagram">
           <svg viewBox="0 0 420 210" role="img" aria-label="deskpilot and erpnext-mcp-native permission architecture">
             <rect x="12" y="20" width="124" height="52" rx="2" fill="#fcfaf5" stroke="#14171c" stroke-width="1.2"/>
-            <text x="74" y="42" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#14171c">ERPNext Desk UI</text>
-            <text x="74" y="57" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#505865">spotlight + SOP</text>
+            <text x="74" y="42" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#14171c">ERPNext Desk</text>
+            <text x="74" y="57" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#505865">Guided UI + SOPs</text>
 
             <rect x="12" y="130" width="124" height="52" rx="2" fill="#fcfaf5" stroke="#14171c" stroke-width="1.2"/>
-            <text x="74" y="152" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#14171c">MCP Clients</text>
-            <text x="74" y="167" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#505865">Claude &middot; GPT &middot; n8n</text>
+            <text x="74" y="152" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#14171c">External Agents</text>
+            <text x="74" y="167" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#505865">MCP Clients</text>
 
             <rect x="166" y="72" width="112" height="60" rx="2" fill="#e6eff6" stroke="#134a74" stroke-width="1.3"/>
-            <text x="222" y="96" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.8" fill="#134a74">MCP / OAuth 2.0</text>
-            <text x="222" y="110" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#134a74">16 read tools</text>
-            <text x="222" y="122" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#134a74">telemetry</text>
+            <text x="222" y="96" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.8" fill="#134a74">In-Process MCP</text>
+            <text x="222" y="110" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#134a74">OAuth 2.0 &amp; API</text>
+            <text x="222" y="122" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#134a74">Usage Telemetry</text>
 
             <rect x="308" y="72" width="100" height="60" rx="2" fill="#e4f2eb" stroke="#176643" stroke-width="1.3"/>
             <text x="358" y="96" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.8" fill="#176643">Frappe ORM</text>
-            <text x="358" y="110" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#176643">live docs +</text>
-            <text x="358" y="122" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#176643">native perms</text>
+            <text x="358" y="110" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#176643">Live Records &amp;</text>
+            <text x="358" y="122" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#176643">Native Perms</text>
 
             <path d="M136 46 L152 46 L152 94 L166 94" stroke="#14171c" stroke-width="1.2" fill="none"/>
             <path d="M136 156 L152 156 L152 110 L166 110" stroke="#14171c" stroke-width="1.2" fill="none"/>
             <path d="M278 102 L308 102" stroke="#176643" stroke-width="1.3" fill="none"/>
           </svg>
-          <p class="diagram-cap">Fig 3. In-process Frappe MCP boundary enforces document permissions and read-only guarantees.</p>
+          <p class="diagram-cap">Fig 3. In-process ERPNext MCP layer keeping agent access inside native document permissions.</p>
         </div>
       </article>
 
-      <!-- CASE 4: voice-line -->
+      <!-- PLATE 4: voice-line -->
       <article class="study" id="case-voice-line" data-domain="realtime">
         <div>
           <div class="study-meta">
-            <span>Open Source &middot; Apache-2.0 &middot; Real-Time DSP</span>
-            <span class="pill">Reproducible Benchmark</span>
+            <span>Open Source &middot; Real-Time Voice &amp; Control</span>
+            <span class="pill">Local-First Voice</span>
           </div>
-          <h3>voice-line — CPU-Only WebRTC Voice Control Under Acoustic Echo</h3>
+          <h3>voice-line: Local Voice Control for Autonomous Coding Agents</h3>
           <div class="spec-grid">
-            <p class="spec-block"><span class="spec-tag">Constraint</span>On speakerphone, playback audio leaks into the microphone during the first 100 ms before browser AEC converges; under direct echo injection (-25 dB and -10 dB), LiveKit Agents and Pipecat cut off 10 of 10 replies on their own voice.</p>
-            <p class="spec-block"><span class="spec-tag">Architecture</span>Built a CPU-only WebRTC voice loop (Moonshine + Parakeet STT, Smart Turn, Pocket TTS) driving Claude Code, Codex, OpenCode, and Antigravity sessions with spoken approval read-backs. Paired server-side WebRTC AEC3 with a 32 ms dual-witness barge-in gate checking both cancelled and raw mic streams plus opening-burst waveform cross-correlation.</p>
-          </div>
-          <div class="tradeoff-box">
-            <b>Honest limits documented:</b> Runs completely offline on CPU at ~1.3 cores while speaking and ~12s cold start; trades higher local RAM (~2.9 GB) for zero cloud speech keys and 0/10 echo cutoffs.
-          </div>
-          <div class="metrics">
-            <span><b>0 / 10</b>echo cutoffs vs 10/10</span>
-            <span><b>0.47s</b>median barge-in stop</span>
-            <span><b>1.90s</b>short-turn latency</span>
+            <p class="spec-block">
+              A local-first WebRTC voice layer that lets engineers direct long-horizon coding sessions across Claude Code, Codex, OpenCode, and Antigravity from a phone or browser without cloud speech dependencies.
+            </p>
+            <p class="spec-block">
+              Designed around real speakerphone acoustics using local speech models, server-side WebRTC echo cancellation, and dual-witness barge-in gating so hands-free sessions stay responsive without interrupting themselves.
+            </p>
           </div>
           <div class="links">
             <a href="https://github.com/mdad-elec/voice-line" target="_blank" rel="noopener">github.com/mdad-elec/voice-line &rarr;</a>
-            <a href="https://dev.to/mohamedahmed_elbereir_c8e/why-voice-agents-cut-themselves-off-when-they-hear-their-own-voice-and-a-cpu-only-fix-41dj" target="_blank" rel="noopener">Benchmark Write-up (DEV.to) &rarr;</a>
+            <a href="https://dev.to/mohamedahmed_elbereir/why-voice-agents-cut-themselves-off-when-they-hear-their-own-voice-and-a-cpu-only-fix-41dj" target="_blank" rel="noopener">DEV.to Deep Dive &rarr;</a>
           </div>
         </div>
         <div class="diagram">
-          <svg viewBox="0 0 420 220" role="img" aria-label="voice-line audio echo cancellation and dual-witness barge-in gate">
+          <svg viewBox="0 0 420 220" role="img" aria-label="voice-line local voice control architecture">
             <rect x="8" y="16" width="110" height="44" rx="2" fill="#fcfaf5" stroke="#14171c" stroke-width="1.2"/>
-            <text x="63" y="36" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#14171c">Mic 16kHz</text>
-            <text x="63" y="50" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.6" fill="#505865">10 ms frames</text>
+            <text x="63" y="36" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#14171c">Mic Stream</text>
+            <text x="63" y="50" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.6" fill="#505865">Phone / Browser</text>
 
             <rect x="8" y="154" width="110" height="44" rx="2" fill="#fcfaf5" stroke="#14171c" stroke-width="1.2"/>
-            <text x="63" y="174" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#14171c">TTS Playback</text>
-            <text x="63" y="188" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.6" fill="#505865">reference stream</text>
+            <text x="63" y="174" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#14171c">Local TTS</text>
+            <text x="63" y="188" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.6" fill="#505865">Reference Audio</text>
 
             <rect x="152" y="16" width="112" height="44" rx="2" fill="#e6eff6" stroke="#134a74" stroke-width="1.3"/>
             <text x="208" y="36" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#134a74">WebRTC AEC3</text>
-            <text x="208" y="50" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.6" fill="#134a74">server-side CPU</text>
+            <text x="208" y="50" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.6" fill="#134a74">Server-Side CPU</text>
 
             <rect x="152" y="88" width="112" height="52" rx="2" fill="#fcfaf5" stroke="#14171c" stroke-width="1.2"/>
-            <text x="208" y="109" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.8" fill="#14171c">Dual-Witness Gate</text>
-            <text x="208" y="123" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#505865">cancelled + raw mic</text>
-            <text x="208" y="134" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#505865">xcorr + 15dB duck</text>
+            <text x="208" y="109" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.8" fill="#14171c">Barge-In Gate</text>
+            <text x="208" y="123" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#505865">Dual-Witness</text>
+            <text x="208" y="134" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#505865">Echo Guard</text>
 
             <rect x="298" y="88" width="114" height="52" rx="2" fill="#e4f2eb" stroke="#176643" stroke-width="1.3"/>
-            <text x="355" y="109" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.8" fill="#176643">CLI Sessions</text>
+            <text x="355" y="109" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.8" fill="#176643">Coding Agents</text>
             <text x="355" y="123" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#176643">Claude / Codex /</text>
             <text x="355" y="134" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#176643">OpenCode + AGY</text>
 
@@ -898,61 +841,62 @@
             <path d="M118 176 L208 176 L208 140" stroke="#134a74" stroke-width="1.1" fill="none"/>
             <path d="M264 114 L298 114" stroke="#176643" stroke-width="1.3" fill="none"/>
           </svg>
-          <p class="diagram-cap">Fig 4. Server-side AEC3 + 32 ms dual-witness gate blocks playback echo without cloud VAD.</p>
+          <p class="diagram-cap">Fig 4. Local-first WebRTC voice loop driving live autonomous coding sessions.</p>
         </div>
       </article>
 
-      <!-- CASE 5: Deterministic Verification & High-Stakes Delivery -->
+      <!-- PLATE 5: Verified Media & Humanitarian Intelligence -->
       <article class="study" id="case-verification" data-domain="realtime">
         <div>
           <div class="study-meta">
-            <span>Live Production &middot; Deterministic Verification</span>
-            <span class="pill">Live Site</span>
+            <span>Public Platforms &middot; Humanitarian Tech</span>
+            <span class="pill">Live Production</span>
           </div>
-          <h3>Deterministic LLM Fidelity Gates for Bilingual News — soutalumma.net</h3>
+          <h3>Verified Bilingual Media &amp; Humanitarian Intelligence</h3>
           <div class="spec-grid">
-            <p class="spec-block"><span class="spec-tag">Constraint</span>Asking a second LLM to grade bilingual Arabic/English news translations misses subtle dateline hallucinations and audio narration drift—unacceptable for humanitarian journalism.</p>
-            <p class="spec-block"><span class="spec-tag">Architecture</span>Built a multi-provider publishing pipeline (translation, summarisation, audio narration, Weaviate vector search and knowledge graph) guarded by deterministic checks: Whisper back-transcription of generated audio plus gazetteer and source-anchor grounding that automatically quarantines unverified claims before release.</p>
-          </div>
-          <div class="metrics">
-            <span><b>64 / 117</b>hallucinated datelines caught</span>
-            <span><b>AR / EN</b>bilingual + narrated</span>
-            <span><b>Weaviate</b>search + graph</span>
+            <p class="spec-block">
+              <b>Sout Al Umma</b> runs an automated Arabic/English news platform combining translation, audio narration, semantic search, and a knowledge graph behind deterministic verification gates that quarantine unverified claims before release.
+            </p>
+            <p class="spec-block">
+              Earlier humanitarian research with <b>MIT Media Lab</b> and <b>MITdesignX</b> (<i>Acacia Pulse</i>) built Arabic NLP pipelines to surface real-time displacement signals alongside national-scale education delivery with <b>UNICEF</b> and <b>Microsoft</b>.
+            </p>
           </div>
           <div class="links">
             <a href="https://soutalumma.net" target="_blank" rel="noopener">soutalumma.net &rarr;</a>
+            <a href="https://sudan.learningpassport.org" target="_blank" rel="noopener">sudan.learningpassport.org &rarr;</a>
+            <a href="https://www.linkedin.com/feed/update/urn:li:activity:7382656311361961984/" target="_blank" rel="noopener">Acacia Pulse Write-up &rarr;</a>
           </div>
         </div>
         <div class="diagram">
-          <svg viewBox="0 0 420 205" role="img" aria-label="Deterministic LLM fidelity gate pipeline">
+          <svg viewBox="0 0 420 205" role="img" aria-label="Deterministic bilingual media verification pipeline">
             <rect x="14" y="24" width="108" height="44" rx="2" fill="#fcfaf5" stroke="#14171c" stroke-width="1.2"/>
-            <text x="68" y="44" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.8" fill="#14171c">Source Draft</text>
-            <text x="68" y="57" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#505865">AR / EN ingest</text>
+            <text x="68" y="44" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.8" fill="#14171c">Source Ingest</text>
+            <text x="68" y="57" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#505865">AR / EN Corpus</text>
 
             <rect x="150" y="24" width="118" height="44" rx="2" fill="#fcfaf5" stroke="#14171c" stroke-width="1.2"/>
-            <text x="209" y="44" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.8" fill="#14171c">Multi-Provider</text>
-            <text x="209" y="57" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#505865">LLM + TTS failover</text>
+            <text x="209" y="44" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.8" fill="#14171c">Generation</text>
+            <text x="209" y="57" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#505865">Translate + Audio</text>
 
             <rect x="150" y="102" width="118" height="72" rx="2" fill="#e6eff6" stroke="#134a74" stroke-width="1.3"/>
             <text x="209" y="123" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.8" fill="#134a74">Fidelity Gate</text>
-            <text x="209" y="138" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#134a74">Whisper back-STT</text>
-            <text x="209" y="151" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#134a74">gazetteer checks</text>
-            <text x="209" y="164" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#134a74">dateline grounding</text>
+            <text x="209" y="138" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#134a74">Back-Transcription</text>
+            <text x="209" y="151" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#134a74">Entity Grounding</text>
+            <text x="209" y="164" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#134a74">Deterministic Pass</text>
 
             <rect x="300" y="114" width="106" height="48" rx="2" fill="#e4f2eb" stroke="#176643" stroke-width="1.3"/>
             <text x="353" y="135" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.8" fill="#176643">Publish + Index</text>
-            <text x="353" y="149" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#176643">Weaviate + Web</text>
+            <text x="353" y="149" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#176643">Graph &amp; Search</text>
 
             <rect x="14" y="118" width="108" height="40" rx="2" fill="#f9eae8" stroke="#9e2a2b" stroke-width="1.1"/>
             <text x="68" y="137" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#9e2a2b">Quarantine</text>
-            <text x="68" y="150" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#9e2a2b">64/117 blocked</text>
+            <text x="68" y="150" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.4" fill="#9e2a2b">Unverified Output</text>
 
             <path d="M122 46 L150 46" stroke="#14171c" stroke-width="1.2"/>
             <path d="M209 68 L209 102" stroke="#134a74" stroke-width="1.2"/>
             <path d="M268 138 L300 138" stroke="#176643" stroke-width="1.3"/>
             <path d="M150 138 L122 138" stroke="#9e2a2b" stroke-width="1.2" stroke-dasharray="3,2"/>
           </svg>
-          <p class="diagram-cap">Fig 5. Deterministic back-STT and gazetteer verification block fabricated datelines before publication.</p>
+          <p class="diagram-cap">Fig 5. Deterministic verification and grounding before public release.</p>
         </div>
       </article>
 
@@ -961,78 +905,76 @@
 
   <section id="writing">
     <div class="sec-head">
-      <h2>Technical Writing &amp; Field Research</h2>
-      <span class="sec-num">02 / BENCHMARKS &amp; PUBLICATIONS</span>
+      <h2>Writing &amp; Research</h2>
+      <span class="sec-num">02 / ARTICLES &amp; NOTES</span>
     </div>
     <div class="exp-item">
       <div class="exp-top">
-        <a class="exp-role" href="https://dev.to/mohamedahmed_elbereir_c8e/why-voice-agents-cut-themselves-off-when-they-hear-their-own-voice-and-a-cpu-only-fix-41dj" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">Why voice agents cut themselves off when they hear their own voice, and a CPU-only fix &rarr;</a>
+        <a class="exp-role" href="https://dev.to/mohamedahmed_elbereir/getting-a-loopback-binding-fix-into-nvidias-computer-use-agent-even-when-outside-prs-are-closed-4j2f" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">Getting a loopback-binding fix into NVIDIA's computer-use agent even when outside PRs are closed &rarr;</a>
         <span class="exp-date">DEV.to &middot; Dec 2026</span>
       </div>
       <p class="exp-desc" style="margin-top:6px;">
-        Direct echo-injection benchmarks comparing LiveKit Agents, Pipecat, and voice-line on CPU: why server-side AEC3 alone fails on opening bursts and how a dual-witness cross-correlation gate takes self-interruptions from 10/10 to 0/10.
+        How a security gap in a local computer-use agent gateway made it upstream into NVIDIA/NOCA through an issue write-up and internal maintainer fix.
       </p>
     </div>
     <div class="exp-item">
       <div class="exp-top">
-        <a class="exp-role" href="https://www.linkedin.com/feed/update/urn:li:activity:7382656311361961984/" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">Acacia Pulse — Arabic NLP &amp; Displacement Intelligence (with MIT Media Lab &amp; MITdesignX) &rarr;</a>
-        <span class="exp-date">Technical Write-up</span>
+        <a class="exp-role" href="https://dev.to/mohamedahmed_elbereir/why-voice-agents-cut-themselves-off-when-they-hear-their-own-voice-and-a-cpu-only-fix-41dj" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">Why voice agents cut themselves off when they hear their own voice, and a CPU-only fix &rarr;</a>
+        <span class="exp-date">DEV.to &middot; Dec 2026</span>
       </div>
       <p class="exp-desc" style="margin-top:6px;">
-        Scrapy, PySpark, CAMeL-BERT NER, and DBSCAN pipeline across 60,000+ social media posts achieving r = 0.55 correlation against UN IOM displacement figures.
+        Acoustic echo failure modes in real-time voice agents and how local WebRTC echo cancellation plus dual-witness gating solves them on CPU.
+      </p>
+    </div>
+    <div class="exp-item">
+      <div class="exp-top">
+        <a class="exp-role" href="https://www.linkedin.com/feed/update/urn:li:activity:7382656311361961984/" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">Acacia Pulse: Arabic NLP &amp; Displacement Intelligence (with MIT Media Lab &amp; MITdesignX) &rarr;</a>
+        <span class="exp-date">Field Research</span>
+      </div>
+      <p class="exp-desc" style="margin-top:6px;">
+        Large-scale Arabic NLP and spatial clustering pipeline tracking humanitarian displacement trends from social media signals.
       </p>
     </div>
   </section>
 
   <section id="leadership">
     <div class="sec-head">
-      <h2>Enterprise Delivery, Leadership &amp; Stack</h2>
-      <span class="sec-num">03 / OPERATING TRACK RECORD</span>
+      <h2>Track Record &amp; Domains</h2>
+      <span class="sec-num">03 / LEADERSHIP</span>
     </div>
 
     <div class="two-col">
       <div>
         <div class="exp-item">
           <div class="exp-top">
-            <span class="exp-role">AI &amp; Automation Engineer (Technical Lead)</span>
-            <span class="exp-date">Jun 2024 – Present</span>
+            <span class="exp-role">AI &amp; Automation Technical Lead</span>
+            <span class="exp-date">2024 – Present</span>
           </div>
           <div class="exp-org">Designer Shaik Inc WLL &middot; Manama, Bahrain</div>
           <p class="exp-desc">
-            Owned architecture across a multi-agent Rust runtime, heterogeneous on-prem AI compute cluster (DGX Spark, Jetson Thor, RTX, FEVM), and ERP-integrated e-commerce, banking (KFH), Tap, ZATCA Phase 2, Aramex/DHL/3PL WMS, and PLM rails. Coached IT, Design, and R&amp;D teams onto custom agents, commanded ERP security incident containment and checkout IDOR/idempotency hardening, led a 26-container AWS regional migration, authored IT RACI/JDs, reviewed engineering hires, and owned Executive Office cadence.
+            Leading AI architecture, on-prem GPU infrastructure, autonomous multi-agent platforms, and full-stack enterprise modernization across operations, e-commerce, and R&amp;D. Transitioned core systems in-house and guided cross-functional teams onto daily agent workflows.
           </p>
         </div>
 
         <div class="exp-item">
           <div class="exp-top">
-            <span class="exp-role">AI Consultant (Part-time)</span>
+            <span class="exp-role">AI Systems Consultant</span>
             <span class="exp-date">2026</span>
           </div>
           <div class="exp-org">National Center for Peace and Development &middot; <a href="https://soutalumma.net" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">soutalumma.net</a></div>
           <p class="exp-desc">
-            Bilingual Arabic/English publishing pipeline, Weaviate search &amp; knowledge graph, multi-provider failover, and deterministic Whisper + gazetteer verification gates.
+            Architected an automated bilingual Arabic/English publishing, audio narration, semantic search, and deterministic verification platform.
           </p>
         </div>
 
         <div class="exp-item">
           <div class="exp-top">
-            <span class="exp-role">IT Consultant &amp; Web Developer</span>
-            <span class="exp-date">Apr 2024 – Jun 2024</span>
-          </div>
-          <div class="exp-org">FaceOne Engineering Consultants &middot; Abu Dhabi, UAE</div>
-          <p class="exp-desc">
-            Python/SQL consolidation pipelines, Tesseract OCR contract extraction, Power BI tracking dashboards, and automated Azure hosting.
-          </p>
-        </div>
-
-        <div class="exp-item">
-          <div class="exp-top">
-            <span class="exp-role">E-Learning Consultant &amp; Localization Lead</span>
-            <span class="exp-date">Jun 2021 – Jul 2023</span>
+            <span class="exp-role">Technical &amp; Localization Lead</span>
+            <span class="exp-date">2021 – 2023</span>
           </div>
           <div class="exp-org">UNICEF Sudan &middot; <a href="https://sudan.learningpassport.org" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">sudan.learningpassport.org</a></div>
           <p class="exp-desc">
-            Led a 6-person technical team delivering Sudan's national grade 1–8 offline-first curriculum to 8.1M+ students with Microsoft's Learning Passport team, built a 94%-accuracy OCR pipeline, and contributed to UNICEF Giga satellite school-mapping ML.
+            Led the technical team partnering with Microsoft to deliver Sudan's national offline-first digital curriculum, reaching over 8 million students, alongside machine learning work for UNICEF Giga school mapping.
           </p>
         </div>
       </div>
@@ -1040,23 +982,21 @@
       <aside class="stack-box">
         <div class="stack-group">
           <h4>Systems &amp; Languages</h4>
-          <p>Python, Rust, TypeScript, JavaScript, SQL, CUDA / C++, PHP</p>
+          <p>Rust, Python, TypeScript, CUDA / C++, SQL</p>
         </div>
         <div class="stack-group">
-          <h4>AI, Agents &amp; On-Prem Compute</h4>
-          <p>Multi-agent orchestration, MCP, ACP v1, AG-UI/SSE, RAG, deterministic evals, DGX Spark, Jetson Thor, RTX 5070 Ti / 3090, FEVM, NIM, 131K-context serving, WebRTC AEC3, Whisper, CAMeL-BERT, OpenCV</p>
+          <h4>AI &amp; Autonomous Systems</h4>
+          <p>Multi-agent runtimes, MCP / ACP, local &amp; on-prem GPU clusters, real-time voice/WebRTC, deterministic verification</p>
         </div>
         <div class="stack-group">
-          <h4>Infrastructure &amp; Enterprise Rails</h4>
-          <p>PostgreSQL, Redis, RabbitMQ, Weaviate, Firecracker microVMs, Docker, AWS, Azure, FastAPI, SvelteKit, ERPNext/Frappe, iDempiere, OpenUSD/Omniverse, Speckle, OAuth 2.0, KFH, Tap, ZATCA Phase 2, Aramex/DHL/WMS</p>
+          <h4>Infrastructure &amp; Platforms</h4>
+          <p>Firecracker sandboxes, distributed backends, enterprise ERP platforms, OpenUSD / 3D pipelines, cloud &amp; on-prem operations</p>
         </div>
         <div class="stack-group">
-          <h4>Verified Credentials</h4>
+          <h4>Education &amp; Credentials</h4>
           <p>
             B.Sc. (Hons) Electrical &amp; Electronic Engineering, University of Khartoum &middot;
-            <a href="https://www.credly.com/badges/4d95070f-6e4d-4560-ae8a-5d408edf9c33/public_url" target="_blank" rel="noopener">AWS Solutions Architect</a> &middot;
-            <a href="https://www.coursera.org/verify/professional-cert/WDGFUK3TEVTC" target="_blank" rel="noopener">IBM Data Science</a> &middot;
-            <a href="https://coursera.org/verify/7BVFHKR8RB33" target="_blank" rel="noopener">DeepLearning.AI Data Modeling</a>
+            <a href="https://www.credly.com/badges/4d95070f-6e4d-4560-ae8a-5d408edf9c33/public_url" target="_blank" rel="noopener">AWS Solutions Architect</a>
           </p>
         </div>
       </aside>
@@ -1066,13 +1006,14 @@
   <section id="contact">
     <div class="contact-band">
       <div>
-        <h3>Working on high-stakes enterprise AI or Forward Deployed Engineering?</h3>
-        <p>Available across Bahrain, UAE, Qatar, Saudi Arabia, and global remote. Reach out for Forward Deployed AI / Technical Lead roles or sanitized architecture walkthroughs.</p>
+        <h3>Building ambitious AI systems or infrastructure?</h3>
+        <p>Open to conversations around autonomous agent platforms, on-prem AI infrastructure, technical leadership, and high-stakes deployments across the GCC and globally.</p>
       </div>
       <div class="cta-row">
         <a class="btn primary" href="mailto:mdad.alwathig@gmail.com">mdad.alwathig@gmail.com</a>
         <a class="btn" href="https://linkedin.com/in/mohamedahmed-elbereir" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn" href="https://github.com/mdad-elec" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://x.com/babymdad" target="_blank" rel="noopener">X</a>
       </div>
     </div>
   </section>
@@ -1086,7 +1027,8 @@
       <a href="mailto:mdad.alwathig@gmail.com">Email</a> &nbsp;/&nbsp;
       <a href="https://github.com/mdad-elec" target="_blank" rel="noopener">GitHub</a> &nbsp;/&nbsp;
       <a href="https://linkedin.com/in/mohamedahmed-elbereir" target="_blank" rel="noopener">LinkedIn</a> &nbsp;/&nbsp;
-      <a href="https://dev.to/mohamedahmed_elbereir_c8e" target="_blank" rel="noopener">DEV.to</a>
+      <a href="https://dev.to/mohamedahmed_elbereir" target="_blank" rel="noopener">DEV.to</a> &nbsp;/&nbsp;
+      <a href="https://x.com/babymdad" target="_blank" rel="noopener">X</a>
     </span>
   </footer>
 </div>
