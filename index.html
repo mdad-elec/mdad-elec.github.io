@@ -71,11 +71,6 @@
       from { opacity: 0; transform: translateY(11px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    @keyframes pulse-forest {
-      0% { box-shadow: 0 0 0 0 rgba(36, 79, 61, 0.45); }
-      70% { box-shadow: 0 0 0 6px rgba(36, 79, 61, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(36, 79, 61, 0); }
-    }
 
     .anim-1 { animation: rise 0.48s ease both; }
     .anim-2 { animation: rise 0.56s ease 0.08s both; }
@@ -153,32 +148,6 @@
       grid-template-columns: 1.5fr 1fr;
       gap: 44px;
       align-items: end;
-    }
-
-    /* Fun Archival Tag: Autonomously Updated by AI Workflows */
-    .ai-live-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 5px 12px;
-      margin: 0 0 18px;
-      border-radius: 3px;
-      background: var(--surface);
-      border: 1px solid var(--forest-border);
-      border-left: 3px solid var(--forest);
-      font-family: var(--mono);
-      font-size: 11.3px;
-      color: var(--forest);
-      letter-spacing: 0.01em;
-    }
-    .pulse-dot {
-      display: inline-block;
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--forest);
-      animation: pulse-forest 2.5s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
-      flex-shrink: 0;
     }
 
     .eyebrow {
@@ -611,15 +580,6 @@
       font-size: 11.8px;
       color: var(--muted);
     }
-    .footer-left {
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-    }
-    .footer-auto {
-      font-size: 11px;
-      color: var(--forest);
-    }
     footer a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); }
     footer a:hover { color: var(--forest); border-color: var(--forest); }
 
@@ -652,7 +612,7 @@
       .contact-band { padding: 26px 22px; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .anim-1, .anim-2, .anim-3, .pulse-dot { animation: none; }
+      .anim-1, .anim-2, .anim-3 { animation: none; }
     }
   </style>
 </head>
@@ -674,10 +634,6 @@
 
     <header class="hero anim-1" id="top">
       <div>
-        <div class="ai-live-tag" title="Staged locally, verified by QA gates, and human-approved via Telegram before deploy.">
-          <span class="pulse-dot" aria-hidden="true"></span>
-          <span>This site is getting autonomously updated by AI workflows</span>
-        </div>
         <p class="eyebrow">AI Systems Architect &middot; Autonomous Agents &amp; Compute</p>
         <h1>Mohamed Ahmed Elbereir</h1>
         <p class="lead">
@@ -694,8 +650,8 @@
 
       <aside class="dossier" aria-label="Overview">
         <div class="dossier-head">
-          <!-- PIPELINE:LOCATION_HERO --><span><span class="dot"></span>Abu Dhabi, UAE</span>
-          <span class="region-tag">GCC &amp; Global</span>
+          <span><span class="dot"></span>Overview</span>
+          <span class="region-tag">00 / PROFILE</span>
         </div>
         <dl>
           <dt>Focus</dt>
@@ -703,7 +659,7 @@
           <dt>Core Stack</dt>
           <dd>Rust &middot; Python &middot; TypeScript &middot; CUDA</dd>
           <dt>Compute</dt>
-          <dd>DGX Spark &middot; Jetson Thor &middot; RTX</dd>
+          <dd>DGX Spark &middot; Jetson Thor &middot; RTX &middot; AMD</dd>
           <dt>Interfaces</dt>
           <dd>MCP &middot; ACP &middot; WebRTC &middot; OpenUSD</dd>
           <dt>Languages</dt>
@@ -763,7 +719,7 @@
           <h3>Heterogeneous On-Prem AI Infrastructure &amp; Upstream Inference</h3>
           <div class="spec-grid">
             <p class="spec-block">
-              Operating a mixed on-prem GPU estate across NVIDIA DGX Spark, Jetson Thor, and RTX workstations to run long-context open-weight models, 3D/OpenUSD pipelines, and local speech and inference gateways independently of public cloud APIs.
+              Operating a mixed on-prem GPU estate across NVIDIA DGX Spark, Jetson Thor, RTX, and AMD nodes to run long-context open-weight models, 3D/OpenUSD pipelines, and local speech and inference gateways independently of public cloud APIs.
             </p>
             <p class="spec-block">
               Beyond internal infrastructure, I contribute upstream to open-source AI and inference projects, including GPU kernel and multi-turn KV work in <b>zephel01/Abyss</b> and security hardening accepted into NVIDIA's computer-use agent stack (<b>NVIDIA/NOCA</b>).
@@ -777,20 +733,24 @@
         </div>
         <div class="diagram">
           <svg viewBox="0 0 420 220" role="img" aria-label="Heterogeneous on-prem AI compute cluster architecture">
-            <rect x="12" y="14" width="120" height="48" rx="2" fill="#244f3d" stroke="#1b3d2f" stroke-width="1.2"/>
-            <text x="72" y="34" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="600" fill="#faf8f3">DGX Spark</text>
-            <text x="72" y="49" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.2" fill="#d3e3d9">Open Models / NIM</text>
+            <rect x="12" y="14" width="93" height="48" rx="2" fill="#244f3d" stroke="#1b3d2f" stroke-width="1.2"/>
+            <text x="58.5" y="34" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.1" font-weight="600" fill="#faf8f3">DGX Spark</text>
+            <text x="58.5" y="49" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.8" fill="#d3e3d9">Open Models</text>
 
-            <rect x="150" y="14" width="120" height="48" rx="2" fill="#f6e9e4" stroke="#9b442b" stroke-width="1.3"/>
-            <text x="210" y="34" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="600" fill="#9b442b">RTX Nodes</text>
-            <text x="210" y="49" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.2" fill="#9b442b">MoE &amp; OpenUSD</text>
+            <rect x="113" y="14" width="93" height="48" rx="2" fill="#f6e9e4" stroke="#9b442b" stroke-width="1.3"/>
+            <text x="159.5" y="34" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.1" font-weight="600" fill="#9b442b">RTX Nodes</text>
+            <text x="159.5" y="49" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.8" fill="#9b442b">MoE &amp; OpenUSD</text>
 
-            <rect x="288" y="14" width="120" height="48" rx="2" fill="#e6efe9" stroke="#244f3d" stroke-width="1.3"/>
-            <text x="348" y="34" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="600" fill="#244f3d">Jetson Thor</text>
-            <text x="348" y="49" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.2" fill="#244f3d">Edge &amp; Speech</text>
+            <rect x="214" y="14" width="93" height="48" rx="2" fill="#e9ece9" stroke="#434d47" stroke-width="1.3"/>
+            <text x="260.5" y="34" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.1" font-weight="600" fill="#232220">AMD Nodes</text>
+            <text x="260.5" y="49" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.8" fill="#434d47">Local Inference</text>
+
+            <rect x="315" y="14" width="93" height="48" rx="2" fill="#e6efe9" stroke="#244f3d" stroke-width="1.3"/>
+            <text x="361.5" y="34" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.1" font-weight="600" fill="#244f3d">Jetson Thor</text>
+            <text x="361.5" y="49" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.8" fill="#244f3d">Edge &amp; Speech</text>
 
             <rect x="12" y="90" width="396" height="42" rx="2" fill="#faf8f3" stroke="#2c2a27" stroke-width="1.2"/>
-            <text x="210" y="108" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="600" fill="#232220">Local Inference, CUDA Path &amp; Internal MCP Gateways</text>
+            <text x="210" y="108" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="600" fill="#232220">Local Inference, GPU Compute &amp; Internal MCP Gateways</text>
             <text x="210" y="122" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.2" fill="#6c675e">Long-context open models &middot; tiered MoE serving &middot; private data boundary</text>
 
             <rect x="12" y="158" width="122" height="46" rx="2" fill="#f6e9e4" stroke="#9b442b" stroke-width="1.15"/>
@@ -805,7 +765,7 @@
             <text x="347" y="178" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.4" font-weight="600" fill="#3c3a35">Cluster Storage</text>
             <text x="347" y="192" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.2" fill="#6c675e">Model &amp; 3D Assets</text>
 
-            <path d="M72 62 L72 90 M210 62 L210 90 M348 62 L348 90" stroke="#6c675e" stroke-width="1.15"/>
+            <path d="M58.5 62 L58.5 90 M159.5 62 L159.5 90 M260.5 62 L260.5 90 M361.5 62 L361.5 90" stroke="#6c675e" stroke-width="1.15"/>
             <path d="M210 132 L210 158 M210 145 L73 145 L73 158 M210 145 L347 145 L347 158" stroke="#9b442b" stroke-width="1.15" fill="none"/>
           </svg>
           <p class="diagram-cap">Fig 1. On-prem heterogeneous GPU topology built for private enterprise AI workloads.</p>
@@ -1149,10 +1109,7 @@
 
 <div class="wrap">
   <footer>
-    <div class="footer-left">
-      <!-- PIPELINE:LOCATION_FOOTER --><span>Mohamed Ahmed Elbereir &middot; Abu Dhabi, UAE</span>
-      <!-- PIPELINE:LAST_SYNCED --><span class="footer-auto">Autonomously updated by AI workflows (human-approved via Telegram) &middot; Synced 2026-12-31</span>
-    </div>
+    <span>Mohamed Ahmed Elbereir</span>
     <span>
       <a href="mailto:mdad.alwathig@gmail.com">Email</a> &nbsp;/&nbsp;
       <a href="https://github.com/mdad-elec" target="_blank" rel="noopener">GitHub</a> &nbsp;/&nbsp;
